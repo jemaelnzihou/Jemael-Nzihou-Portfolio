@@ -1,5 +1,65 @@
 # 📊 Data Science Projects
 
+## ZABATISSU Data Center Intelligence (DCI)
+
+### AI-Enabled Industrial Intelligence & Energy Optimization
+
+An interactive decision-support application integrating
+data center engineering, artificial intelligence,
+energy optimization, business intelligence and
+financial analytics.
+
+#### Key capabilities
+
+- Data center infrastructure performance monitoring
+- PUE and DCiE analysis
+- Interactive energy optimization scenarios
+- Equipment anomaly identification
+- CAPEX and OPEX financial modeling
+- ROI, NPV and payback evaluation
+- CSV export and business intelligence integration
+
+#### Illustrative simulation results
+
+| Performance indicator | Result |
+|---|---:|
+| Baseline PUE | 1.187 |
+| Target PUE | 1.100 |
+| DCiE | 84.28% |
+| Potential annual energy savings | 756,986 kWh |
+| Potential annual gross savings | $90,838 |
+| Potential annual net savings | $85,838 |
+| Estimated simple payback | 1.75 years |
+
+*Results are based on synthetic operational data
+and configurable financial assumptions.*
+
+#### Technologies and methodologies
+
+Python | Streamlit | PowerShell | Power BI |
+Statistical Analytics | Energy Modeling |
+Financial Analytics | Lean Six Sigma | DMAIC
+
+#### Explore the project
+
+- [Commercial Product on Payhip](https://payhip.com/b/6u8G1)
+- [ZABATISSU Website](https://zabatissu-qu0zg2z.gamma.site/)
+
+**ZABATISSU Intelligence — Transforming Knowledge
+into Economic Value.**
+
+---
+
+
+
+
+
+
+
+
+
+
+
 ## **Industrial Wastewater Treatment Optimization**
 
 ### **Chemical Engineering × Project Management (PMP) × Lean Six Sigma × Data Analytics**
