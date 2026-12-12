@@ -1,5 +1,24 @@
 # 📊 Data Science Projects
 
+**ZABATISSU CVD Process Intelligence | Semiconductor Manufacturing & AI**
+
+Developed and deployed a cloud-hosted semiconductor engineering intelligence platform integrating chemical vapor deposition physics, virtual metrology, machine learning, statistical process control, materials science and manufacturing economics.
+
+- Developed 24 engineering modules and a six-module public demonstration.
+- Conducted synthetic confirmation studies covering 18,000 simulated manufacturing runs.
+- Demonstrated an observed confirmation pass rate of 99.9944% and mean batch Ppk of 1.3883.
+- Implemented physics-based prediction, DOE, constrained optimization, feedback control and AI fault classification.
+- Developed financial decision-support models for evaluating hypothetical manufacturing improvements.
+- Deployed the public demonstration using Python, PowerShell, GitHub and Streamlit Cloud.
+
+**Live demonstration:** https://zabatissu-cvd-demo.streamlit.app/
+
+**GitHub:** https://github.com/jemaelnzihou/ZABATISSU-CVD-Demo
+
+All manufacturing performance results are based on synthetic educational studies.
+
+---
+
 ## ZABATISSU Data Center Intelligence (DCI)
 
 ### AI-Enabled Industrial Intelligence & Energy Optimization
@@ -49,16 +68,6 @@ Financial Analytics | Lean Six Sigma | DMAIC
 into Economic Value.**
 
 ---
-
-
-
-
-
-
-
-
-
-
 
 ## **Industrial Wastewater Treatment Optimization**
 
