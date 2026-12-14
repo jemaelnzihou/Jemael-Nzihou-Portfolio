@@ -1,6 +1,6 @@
 # 📊 Data Science Projects
 
-**ZABATISSU CVD Process Intelligence | Semiconductor Manufacturing & AI**
+**ZABATISSU CVD Process Intelligence: Semiconductor Manufacturing & AI**
 
 Developed and deployed a cloud-hosted semiconductor engineering intelligence platform integrating chemical vapor deposition physics, virtual metrology, machine learning, statistical process control, materials science and manufacturing economics.
 
